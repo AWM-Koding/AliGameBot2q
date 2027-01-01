@@ -7,8 +7,8 @@ admin paneldan to'liq foydalanadi.
 O'rnatish va ishga tushirish:
   pip install "aiogram>=3.4,<4" aiosqlite python-dotenv
   # .env fayliga yozing:
-  #   BOT_TOKEN=123456:ABCDEF...
-  #   ADMIN_IDS=123456789
+  #   BOT_TOKEN=8510874992:AAGb-hb_Ml03AFScVvtMmYMn5TiZ9GHt4_E
+  #   ADMIN_IDS=8480810553
   #   DB_PATH=kaldor.db
   sqlite3 kaldor.db < schema.sql
   python bot.py
